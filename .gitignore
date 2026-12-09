@@ -1,0 +1,3 @@
+
+# Agent worktrees (marksman reads only .gitignore)
+.claude/worktrees/
